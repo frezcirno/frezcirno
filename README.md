@@ -2,7 +2,7 @@
 
 Systems engineer working at the boundary of storage, OS kernel, and ML infrastructure.
 
-- 🔭 Building **ML storage & infrastructure** at **ByteDance** (Hangzhou).
+- 🔭 Building **ML storage & infrastructure** at **ByteDance** (AML-Engine).
 - ⚡ Previously worked on **DPU-accelerated Linux kernel networking** at ByteDance and **Tair Serverless KV** (cloud-native Redis on SSD) at Alibaba Cloud.
 - 🎓 M.Eng. in Software Engineering from **Zhejiang University**; B.Eng. from **Tongji University**.
 - 🔧 Hobbyist PCB designer (4-layer E-Ink drivers, pocket oscilloscopes, and USB-PD triggers).
