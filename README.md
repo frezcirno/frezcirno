@@ -11,7 +11,7 @@ Systems engineer working at the boundary of storage, OS kernel, and ML infrastru
 **Upstream**:
 - [Kata Containers]: Streaming container I/O over Dragonball hybrid vsock in `runtime-rs`. (2023–2024) [![Kata 4.0 Contributor][kata-badge]][kata-credly]
 - [Linux Kernel]: OpenSSL 3 EVP migration and `libcrypto` build fixes in `tools/perf`. (2022)
-- Patches to [Mooncake], [RocksDB], [CUTLASS], and [PyTorch]. (2024–2026)
+- Random Patches to [Mooncake], [RocksDB], [CUTLASS], and [PyTorch]. (2024–2026)
 
 **Side Projects**:
 - [Texo]: A CUDA / C++ / Triton kernel suite for GPU micro-benchmarking. (2026)
