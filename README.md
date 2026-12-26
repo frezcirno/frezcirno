@@ -11,7 +11,6 @@ Systems engineer working at the boundary of storage, OS kernel, and ML infrastru
 **Upstream**:
 - [Kata Containers]: Streaming container I/O over Dragonball hybrid vsock in `runtime-rs`. (2023–2024) [![Kata 4.0 Contributor][kata-badge]][kata-credly]
 - [Linux Kernel]: OpenSSL 3 EVP migration and `libcrypto` build fixes in `tools/perf`. (2022)
-- Random Patches to [Mooncake], [RocksDB], [CUTLASS], and [PyTorch]. (2024–2026)
 
 **Side Projects**:
 - [Texo]: A CUDA / C++ / Triton kernel suite for GPU micro-benchmarking. (2026)
@@ -26,10 +25,6 @@ Systems engineer working at the boundary of storage, OS kernel, and ML infrastru
 [kata-badge]: https://img.shields.io/badge/Kata_4.0-Contributor-F45D37?labelColor=183446
 [kata-credly]: https://www.credly.com/badges/f3acf011-88d1-4a99-892a-2ffbff84054f
 [Linux Kernel]: https://github.com/torvalds/linux/commit/6ea9da51a5c00c9d9309c4c9aa21cbe63c799c56
-[Mooncake]: https://github.com/kvcache-ai/Mooncake/pull/5609
-[RocksDB]: https://github.com/meta/rocksdb/pull/12924
-[CUTLASS]: https://github.com/NVIDIA/cutlass/pull/3467
-[PyTorch]: https://github.com/pytorch/pytorch/pull/201337
 [Texo]: https://github.com/frezcirno/Texo
 [mimalloc-rs]: https://github.com/frezcirno/mimalloc-rs
 [YCSB-lightning]: https://github.com/frezcirno/YCSB-lightning
